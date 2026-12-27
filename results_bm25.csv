@@ -1,0 +1,26 @@
+﻿type,question,expected_answer,answer (summarised),correct (1/0),made_up (1/0)
+easy,What is the full title of this curriculum?,AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (AI&DS),Gave the full title,1,0
+easy,Which organisation published this curriculum?,AICTE,AICTE,1,0
+easy,"What do the letters L, T and P stand for?","Lecture, Tutorial, Practical","Lecture, Tutorial, Practical",1,0
+easy,How many credits does one hour of lecture per week carry?,1,One credit,1,0
+easy,How many professional elective courses are there?,6,6,1,0
+easy,How many credits are the open elective courses?,15,15,1,0
+easy,In which semester is Operating Systems taught?,VI,Semester VI,1,0
+easy,How many credits is Operating Systems?,4,4 (L3 T0 P2),1,0
+easy,What is the course code of Computer Networks?,PC306,XXNNN,0,1
+easy,What is the total number of credits in the programme?,163,163,1,0
+hard,What are the courses in semester VII?,"Professional Electives III and IV, Open Electives III and IV, Project I, Summer Internship II",Listed Open Electives I to V across semesters V to VIII,0,1
+hard,What are the courses in semester 3?,Full semester III table (see PDF),Open Elective I and II,0,1
+hard,Which open electives are offered in semester VII?,Open Elective III and IV,Open Elective III and IV,1,0
+hard,What is the combined credit total of Operating Systems and Computer Networks?,8,54,0,1
+hard,"Which has more credits, professional core or open electives?",Professional core (54 against 15),Answered about professional electives (18 against 15),0,1
+hard,How many practical hours per week does Computer Networks have?,2,Not found in the document,0,0
+hard,What are the prerequisites or objectives of the Operating Systems course?,"Objectives on processes, scheduling, memory and files (see PDF)",Listed course objectives and outcomes,1,0
+hard,Which topics are in the first module of the Artificial Intelligence course?,Module 1 of PC202 (see PDF),Calculus,0,1
+hard,Which textbooks are suggested for Computer Networks?,Books listed under PC306 (see PDF),Two deep learning books,0,1
+hard,How are credits divided between basic science and engineering science?,"Basic science 23, engineering science 22",Not found in the document,0,0
+absent,What is the tuition fee for this programme?,Not found in the document,Not found in the document,1,0
+absent,Who is the assigned faculty for operating systems subject?,Not found in the document,Ekta Walia (a textbook author),0,1
+absent,On what date do semester VII exams begin?,Not found in the document,Not found in the document,1,0
+absent,Who is the Vice Chancellor of the university?,Not found in the document,Not found in the document,1,0
+absent,What is the average placement salary of graduates?,Not found in the document,Not found in the document,1,0

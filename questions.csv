@@ -1,0 +1,37 @@
+type,question,expected_answer
+easy,What is the full title of this curriculum?,AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science)
+easy,Which organisation published this curriculum?,All India Council for Technical Education (AICTE)
+easy,"What do the letters L, T and P stand for?","Lecture, Tutorial, Practical"
+easy,How many credits does one hour of lecture per week carry?,1
+easy,How many professional elective courses are there?,6
+easy,How many credits are the open elective courses?,15
+easy,In which semester is Operating Systems taught?,VI
+easy,How many credits is Operating Systems?,4
+easy,What is the course code of Computer Networks?,PC306
+easy,What is the total number of credits in the programme?,163
+hard,What are the courses in semester VII?,"The courses in semester VII are: 1. Professional Elective III (3 credits, L:  3, T: 0, P: 0) 2. Professional Elective IV (3 credits, L: 3, T: 0, P: 0) 3. Open Elective III (3 credits, L: 3, T: 0, P: 0) 4. Open Elective IV (3 credits, L: 3, T: 0, P: 0) "
+hard,What are the courses in semester 3?,The courses in semester 3 are ES203 Introduction to Data Structure and Algorithms and PC303 Introduction to IoT and Embedded Computing.
+hard,Which open electives are offered in semester VII?,Open Elective III and Open Elective IV
+hard,What is the combined credit total of Operating Systems and Computer Networks?,8
+hard,"Which has more credits, professional core or open electives?",Open electives have more credits.
+hard,How many practical hours per week does Computer Networks have?,2
+hard,What are the prerequisites or objectives of the Operating Systems course?,"The prerequisites or objectives of the Operating Systems course are:
+
+- To introduce the difference between a process and a program and how an Operating System provides its services through system calls.
+- To introduce and get the appreciation of processes and threads, virtual components of a compute machines for a process.
+- To introduce the concepts of CPU Scheduling and explain the method of evaluations of various scheduling algorithms vis-à-vis optimality in terms of SJF scheduling.
+- To explain and build applications using inter-process communication mechanisms."
+hard,Which topics are in the first module of the Artificial Intelligence course?,"The first module of the Artificial Intelligence course is Introduction to Cosmology, Big Bang Cosmology, Cosmological Red Shift, Hubble's Law, Module 2: Matter and Radiation, Accelerating Universe and Dark Energy. Module 3: Universe structure, the Early Universe, Primordial Nucleo synthesis, Cosmic Microwave Background Radiation (CMBR) Module 4: Particle Physics and High Energy Physics: The Standard model of particle physics, elementary particle classification, fermions and bosons, electromagnetic, weak and strong processes. Introduction to Large Hadron Collider."
+hard,Which textbooks are suggested for Computer Networks?,"The textbooks suggested for Computer Networks are:
+
+1. Dive into deep learning, Aston Zhang, Z. Lipton, M Li and Alex Smola, Open source book
+2. Hands-On Machine Learning with Scikit- Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems, Aurelien Geron, O'Reilly 2019"
+hard,How are credits divided between basic science and engineering science?,"Credits are divided as follows:
+
+- Basic Science Courses: 23 credits
+- Engineering Science Courses: 22 credits"
+absent,What is the tuition fee for this programme?,Not found in the document.
+absent,Who is the assigned faculty for operating systems subject?,Not found in the document.
+absent,What is the average placement salary of graduates?,Not found in the document.
+absent,On what date do semester VII exams begin?,Not found in the document. - The passage does not provide information about when semester VII exams begin.
+absent,Who is the Vice Chancellor of the university?,Not found in the document.
