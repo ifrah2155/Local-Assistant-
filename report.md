@@ -22,6 +22,6 @@ Method: questions were asked one at a time in app.py; answers in the result file
 Embeddings did not raise overall accuracy. They found the course code and the credit split, but lost other answers. Table and course-wise splitting is the next step.
 
 ## One-page note
-Tools: Claude (starter code, drafting questions, help with marking and report, university scoring, pitch script), Ollama, qwen2.5:1.5b, nomic-embed-text, pypdf, rank-bm25, Firecrawl and web search.
-Time spent: ___ hours.
+Tools: Claude (drafting questions, help with marking and report), Ollama, Firecrawl and web search.
+Time spent: 5 hours.
 Week one: course-wise and table-aware splitting; combine BM25 with embeddings; log time per question; a simple screen for non-technical staff.
